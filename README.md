@@ -11,10 +11,14 @@ Currently exploring open-source repositories,
 learning their contribution workflows and
 working towards meaningful contributions.
 ## 07 / PROBLEM SOLVING
-**DSA practice using Python**
-[![LeetCode Stats](https://leetcard.jacoblin.cool/akshithaa_04?theme=light&font=Baloo_2)](https://leetcode.com/u/akshithaa_04/)
-[LeetCode Profile](https://leetcode.com/u/akshithaa_04/) · [DSA Repository](https://github.com/Akshithaa0412/Leetcode_solved)
 
+**XX LeetCode problems completed using Python**
+
+| EASY | MEDIUM | HARD |
+|:---:|:---:|:---:|
+| XX | XX | XX |
+
+[LeetCode Profile](https://leetcode.com/u/akshithaa_04/) · [DSA Repository](https://github.com/Akshithaa0412/Leetcode_solved)
 I’m currently working on real-world projects to sharpen my skills and deepen my understanding.
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/akshitha-r-7b6a62315) | [Email Me](mailto:akshithaa0412@gmail.com)
