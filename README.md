@@ -17,7 +17,7 @@ working towards meaningful contributions.
 <!-- LEETCODE-STATS-START -->
 | EASY | MEDIUM | HARD | TOTAL |
 |:---:|:---:|:---:|:---:|
-| 37 | 3 | 0 | 40 |
+| 37 | 4 | 0 | 41 |
 <!-- LEETCODE-STATS-END -->
 
 [LeetCode Profile](https://leetcode.com/u/akshithaa_04/) · [DSA Repository](https://github.com/Akshithaa0412/Leetcode_solved)
